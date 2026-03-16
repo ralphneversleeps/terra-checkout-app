@@ -1,0 +1,16 @@
+name = "terra-checkout-assurance"
+client_id = "52e95eaaeec092e06fa5a5ccb533a72b"
+application_url = "https://itsterra.com.au"
+embedded = false
+
+[access_scopes]
+scopes = "read_checkouts"
+
+[auth]
+redirect_urls = ["https://itsterra.com.au/auth/callback"]
+
+[webhooks]
+api_version = "2024-01"
+
+[pos]
+embedded = false
